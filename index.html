@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Photo Gallery</title>
+	<link rel="stylesheet" href="css/gallery.css">
+	<script src = "js/gallery.js"></script>
+</head>
+
+<body onload="addFocus()">
+	
+	<h1>Accessible Photo Gallery</h1>
+
+	<main>
+
+		<div id = "image">
+			Hover over an image below to display here.
+		</div>
+
+		<img class = "preview" alt = "Volkswagen Polo &#40;2009&ndash;2017&#41;" src = "imgs/vw-polo.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+		
+		<img class = "preview" alt = "Honda Civic &#40;2006&ndash;2011&#41;" src = "imgs/honda-civic.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+		
+		<img class = "preview" alt = "Hyundai i20 &#40;2015&ndash;2020&#41;" src = "imgs/hyundai-i20.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+		<img class = "preview" alt = "Toyota Aygo &#40;2014&ndash;2022&#41;" src = "imgs/toyota-aygo.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+		<img class = "preview" alt = "Mazda 2 &#40;2007&ndash;2015&#41;" src = "imgs/mazda-2.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+		<img class = "preview" alt = "Peugeot 208 &#40;2012&ndash;2019&#41;" src = "imgs/peugeot-208.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+	</main>
+	
+</body>
+
+</html>
